@@ -5,20 +5,20 @@
 class Pixwel < Formula
   desc "Pixwel developer CLI — receive webhooks locally, replay them, and fire test events."
   homepage "https://pixwel.com"
-  version "0.7.1"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.7.1/pixwel_0.7.1_darwin_amd64.tar.gz"
-      sha256 "ed6a2ed3f358cc8dbf1173c658262f9d59d326a86a23df2c8505c42b00de43dc"
+      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.9.0/pixwel_0.9.0_darwin_amd64.tar.gz"
+      sha256 "db45bea688614a65de8cebc6516efbe4c4dcdf4fe5ac84a1c1c36699c579431b"
 
       define_method(:install) do
         bin.install "pixwel"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.7.1/pixwel_0.7.1_darwin_arm64.tar.gz"
-      sha256 "7103c1398b947984447224ec8b2745ad6a9c80dd1e84f19f1bd9b0618dfc1faa"
+      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.9.0/pixwel_0.9.0_darwin_arm64.tar.gz"
+      sha256 "9aee556c5ca21f1dde266941cdcc0fd69f057e0ad7e15f6ae51854f2c8d3a36b"
 
       define_method(:install) do
         bin.install "pixwel"
@@ -28,15 +28,15 @@ class Pixwel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.7.1/pixwel_0.7.1_linux_amd64.tar.gz"
-      sha256 "36e0e70f143850c8e3671edae7cc357466a80f6ee5f4f75b017c7125036da232"
+      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.9.0/pixwel_0.9.0_linux_amd64.tar.gz"
+      sha256 "acc70c20f48e2a8da0bcbb0f2965f7a4b3121fe45f42c09a21d4c70b12eebfb5"
       define_method(:install) do
         bin.install "pixwel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.7.1/pixwel_0.7.1_linux_arm64.tar.gz"
-      sha256 "0462dad51691f721b6080921c397e27c0c098cbfcc9eb82d3874d9ef2a920cc1"
+      url "https://github.com/Pixwel/pixwel-cli/releases/download/v0.9.0/pixwel_0.9.0_linux_arm64.tar.gz"
+      sha256 "f56781b2f224dba4f438ac86c9a9edc1a6d8640360f3d2cacb858bef6fc4c688"
       define_method(:install) do
         bin.install "pixwel"
       end
